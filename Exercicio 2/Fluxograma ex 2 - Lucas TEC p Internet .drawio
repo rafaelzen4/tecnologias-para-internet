@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="td-glAgEDOJ5ZvpBxwkO">
+    <mxGraphModel dx="1039" dy="1840" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-16" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="-490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&amp;nbsp;INÍCIO&amp;nbsp;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-19" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="eRVhfpYsH5VamJIC4O3e-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-20" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="-420" />
+              <mxPoint x="10" y="-420" />
+              <mxPoint x="10" y="-370" />
+            </Array>
+            <mxPoint x="680" y="-440" as="sourcePoint" />
+            <mxPoint x="30" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=bottom;fontSize=11;align=left;" value="&lt;font&gt;&lt;br&gt; Digitar dados do veículo -&lt;br&gt;Marca + modelo + ano&amp;nbsp;&amp;nbsp;Placa + quilometragem  &lt;br&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="150" x="680" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-33" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value=" Calcular valor total&amp;nbsp;&lt;br&gt;(mão de obra + peças+&amp;nbsp; materiais)" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-28" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;Digitar materiais&amp;nbsp;&lt;br&gt;&amp;nbsp;adicionais&amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="900" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-17" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="-490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;" value="&lt;br&gt;Gerar nº do orçamento&amp;nbsp;&lt;br&gt;e obter data atual &lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-23" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;fontSize=9;" value="Digitar dados do serviço-&amp;nbsp;&lt;br&gt;│ Descrição                  │&lt;br&gt;│ Valor da hora              │&lt;br&gt;│ Quantidade de horas&amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-24" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Calcular mão de obra&amp;nbsp;&lt;br&gt;(valorHora × horas)&amp;nbsp; &amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="280" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-18" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="-490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;Digitar dados do cliente- Nome + telefone&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="-520" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-25" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Digitar dados da peça&amp;nbsp;&lt;br&gt;-&amp;nbsp; Nome + valor + quantidadE" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&amp;nbsp;FIM&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="110" x="40" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-34" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="-250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Calcular parcela&amp;nbsp;&lt;br&gt;total ÷ 3    " vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-27" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="-320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;br&gt; Calcular custo das peças&amp;nbsp;&lt;br&gt;- valor × quantidade    &lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="-400" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-35" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="-200" as="sourcePoint" />
+            <mxPoint x="90" y="-170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-36" edge="1" parent="1" source="eRVhfpYsH5VamJIC4O3e-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="740" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Exibir comprovante completo do orçamento" vertex="1">
+          <mxGeometry height="60" width="120" x="680" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="eRVhfpYsH5VamJIC4O3e-26" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="720" y="-320" as="sourcePoint" />
+            <mxPoint x="80" y="-300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

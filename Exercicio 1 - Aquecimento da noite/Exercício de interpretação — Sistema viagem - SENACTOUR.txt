@@ -1,0 +1,62 @@
+Exercício de interpretação — Sistema de orçamento de viagem
+Perguntas para interpretação: 
+
+1. Qual problema o sistema deve resolver?
+O sistema deve reduzir erros e facilitar os cálculos dos orçamentos de viagem.
+
+2. Qual é o objetivo do sistema?
+Automatizar o cálculo dos custos e gerar um orçamento organizado.
+
+3. Quais são os dados de entrada?
+Nome do cliente, origem, destino, viajantes, dias e valores dos serviços.
+
+4. Quais dados são textos?
+Nome do cliente, cidade de origem e cidade de destino.
+
+5. Quais dados são inteiros?
+Quantidade de viajantes e quantidade de dias.
+
+6. Quais dados são decimais?
+Valores de passagem, hospedagem, alimentação, transporte e passeios.
+
+7. Quais custos dependem da quantidade de viajantes?
+Passagens, alimentação e passeios.
+
+8. Quais custos dependem da quantidade de dias?
+Hospedagem, alimentação e transporte.
+
+9. Como calcular o total das passagens?
+Valor da passagem × quantidade de viajantes.
+
+10. Como calcular o total da hospedagem?
+Valor da diária × quantidade de dias.
+
+11. Como calcular o total da alimentação?
+Valor diário × dias × quantidade de viajantes.
+
+12. Como calcular o total do transporte?
+Valor diário × quantidade de dias.
+
+13. Como calcular o total dos passeios?
+Valor do passeio × quantidade de viajantes.
+
+14. Como calcular o total da viagem?
+Somando todos os custos da viagem.
+
+15. Como calcular o valor por viajante?
+Total da viagem ÷ quantidade de viajantes.
+
+16. Qual a função do rand()?
+Gerar um número aleatório para identificar o orçamento.
+
+17. Qual a função do date()?
+Informar a data de geração do orçamento.
+
+18. Qual a função do number_format()?
+Formatar os valores no padrão monetário brasileiro.
+
+19. Qual a função do readline()?
+Receber dados digitados pelo usuário no terminal.
+
+20. Qual a função do echo e do \n?
+Exibir e organizar as informações apresentadas no terminal.

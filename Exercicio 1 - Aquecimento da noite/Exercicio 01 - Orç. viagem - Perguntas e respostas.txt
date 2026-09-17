@@ -1,0 +1,50 @@
+1- Quais são os dados de entrada?
+Nome do cliente                                                                                                                                                                           
+Cidade de origem                                                                                                                                                                           
+Cidade de destino                                                                                                                                                                             
+Quantidade de viajantes                                                                                                                                                                      
+Quantidade de dias da viagem                                                                                                                                                               
+
+
+2 -Quais variáveis serão necessárias;
+Nome do cliente   STRING/VARCHAR                                                                                                                                                                     
+Cidade de origem      STRING/VARCHAR                                                                                                                                                                         
+Cidade de destino     STRING/VARCHAR                                                                                                                                                                            
+Quantidade de viajantes  INT                                                                                                                                                               
+Quantidade de dias da viagem   INT 
+
+Quais valores devem ser inteiros;
+qnt de viajantes 
+qnt de dias 
+
+quais valores devem ser decimais;
+ valor da passagem por pessoa                                                                                                                                                          
+ valor da diária                                                                                                                                                                        
+ valor diário da alimentação por pessoa:                                                                                                                                                  
+ valor diário do transporte                                                                                                                                                                
+ valor do passeio por pessoa:0   
+
+
+
+quais cálculos precisam ser realizados;
+Soma e multiplicação 
+
+quais informações deverão aparecer na saída.
+Número do orçamento
+Datao6
+
+DADOS DO CLIENTE
+Nome
+Origem
+Destino
+Quantidade de viajantes
+Quantidade de dias
+
+
+DETALHAMENTO DOS CUSTOS
+
+Passagens
+Hospedagem
+Alimentação
+Transporte
+Passeios
