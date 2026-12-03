@@ -1,0 +1,6 @@
+digraph modelo {
+ graph [rankdir=LR,bgcolor="transparent",pad=.25,nodesep=.5]; node [shape=record,style=filled,fillcolor="#edf4fa",color="#47768d",fontname="Helvetica",fontcolor="#162b3a"];
+ cursos [label="{CURSOS|PK id : INT UNSIGNED\lnome : VARCHAR(120) UNIQUE\lcategoria : ENUM\lcarga_horaria : SMALLINT UNSIGNED\l}"];
+ viajantes [label="{VIAJANTES|PK id : INT UNSIGNED\lnome : VARCHAR(120)\lemail : VARCHAR(150) UNIQUE\lano_origem : SMALLINT UNSIGNED\lstatus : ENUM\lFK curso_id : INT UNSIGNED\l}"];
+ cursos -> viajantes [dir=both,arrowtail=tee,arrowhead=crow,taillabel="1",headlabel="0..N",label="matrícula em",fontname="Helvetica",color="#47768d",minlen=2];
+}

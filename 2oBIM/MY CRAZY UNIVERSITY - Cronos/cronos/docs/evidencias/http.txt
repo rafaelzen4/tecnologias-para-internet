@@ -1,0 +1,6 @@
+index.php: HTTP 200; conteúdo esperado: True
+institucional.php: HTTP 200; conteúdo esperado: True
+assets/style.css: HTTP 200; conteúdo esperado: True
+assets/logo.svg: HTTP 200; conteúdo esperado: True
+assets/portal.svg: HTTP 200; conteúdo esperado: True
+cursos/index.php: HTTP 503; conexão indisponível neste ambiente (sem pdo_mysql); integração pendente.

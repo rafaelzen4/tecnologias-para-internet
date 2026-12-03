@@ -1,0 +1,11 @@
+PASSOU | Curso válido
+PASSOU | Viajante válido
+PASSOU | Carga horária inválida
+PASSOU | E-mail inválido
+PASSOU | Ano fora dos limites
+PASSOU | Curso_id como array rejeitado
+PASSOU | Categoria forjada rejeitada
+PASSOU | Nome vazio rejeitado
+PASSOU | HTML escapado
+PASSOU | ID de SQL injection rejeitado
+Falhas: 0

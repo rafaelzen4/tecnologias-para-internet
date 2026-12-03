@@ -1,0 +1,4 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= e($titulo) ?> | Cronos</title><link rel="stylesheet" href="<?= e($base) ?>assets/style.css"></head><body>
+<header class="top"><nav class="wrap nav"><a class="brand" href="<?= $base ?>index.php"><img src="<?= $base ?>assets/logo.svg" alt=""> <span>CRONOS<small>UNIVERSIDADE TEMPORAL</small></span></a><div class="links"><a href="<?= $base ?>index.php">Início</a><a href="<?= $base ?>institucional.php">Institucional</a><a href="<?= $base ?>cursos/index.php">Cursos</a><a href="<?= $base ?>viajantes/index.php">Viajantes</a></div></nav></header>
+<main class="wrap">
+<?php if(isset($_SESSION['aviso'])): ?><div class="notice" role="status"><?= e($_SESSION['aviso']) ?></div><?php unset($_SESSION['aviso']); endif; ?>

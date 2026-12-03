@@ -1,0 +1,16 @@
+No syntax errors detected in ./includes/footer.php
+No syntax errors detected in ./includes/bootstrap.php
+No syntax errors detected in ./includes/funcoes.php
+No syntax errors detected in ./includes/header.php
+No syntax errors detected in ./includes/listagem.php
+No syntax errors detected in ./viajantes/index.php
+No syntax errors detected in ./viajantes/formulario.php
+No syntax errors detected in ./viajantes/excluir.php
+No syntax errors detected in ./config/conexao.local.exemplo.php
+No syntax errors detected in ./config/conexao.php
+No syntax errors detected in ./index.php
+No syntax errors detected in ./institucional.php
+No syntax errors detected in ./tests/validacoes.php
+No syntax errors detected in ./cursos/index.php
+No syntax errors detected in ./cursos/formulario.php
+No syntax errors detected in ./cursos/excluir.php
